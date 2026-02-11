@@ -1,0 +1,6 @@
+services:
+  freelance_bot:
+    build: .
+    container_name: freelance_hunter_final
+    restart: always
+    env_file: .env

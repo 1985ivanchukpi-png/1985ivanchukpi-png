@@ -1,0 +1,10 @@
+.ssh/
+.cache/
+.bash_history
+.bashrc
+.gitconfig
+.lesshst
+.профиль
+__pycache__/
+*.pyc
+.env
